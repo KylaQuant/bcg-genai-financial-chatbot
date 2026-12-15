@@ -26,7 +26,7 @@
 Add a year (2023, 2024 or 2025) to any question; the default is 2025.
 
 ## How to run
-Put `chatbot.py` and `financial_data.csv` in the same folder, run `python chatbot.py` and type questions (`quit` to exit). Test output is in `test_results.txt`.
+Put `chatbot.py` and `financial_data.csv` in the same folder, run `python chatbot.py` and type questions (`quit` to exit). Test output is in `test_results.txt`.  Install pandas first with `pip install -r requirements.txt`.
 
 ## Limitations
 - Keyword matching, not real language understanding: unusual wording or spelling mistakes may not be recognised, and a question naming two companies only uses one.
@@ -37,3 +37,19 @@ Put `chatbot.py` and `financial_data.csv` in the same folder, run `python chatbo
 
 ## Next steps
 Add NLP (e.g. intent classification) to understand free-form questions, connect to live data (e.g. the SEC EDGAR API), and build a simple web interface with Flask.
+
+
+## Example conversation
+```
+You: What is Apple's total revenue?
+Bot: Apple's total revenue in FY2025 was $416.2bn, up 6.4% on the year before.
+
+You: How has net income changed over the last year?
+Bot: Apple's net income in FY2025 was $112.0bn, up 19.5% on the year before. Note: the jump is partly because 2024 included a one-off $10.2bn tax charge.
+
+You: What about Tesla?
+Bot: Tesla's net income in FY2025 was $3.8bn, down 46.5% on the year before.
+
+You: What's the weather like?
+Bot: Sorry, I didn't understand that. I can answer about revenue, net income, profit margin, debt, or compare the companies. Type 'help' for examples.
+```
