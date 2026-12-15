@@ -1,0 +1,42 @@
+You: help
+Bot: I can answer questions about Apple, Microsoft and Tesla (fiscal years 2023-2025). Try:
+- What is Apple's total revenue?
+- How has net income changed over the last year?
+- What is Tesla's profit margin?
+- How much debt does Microsoft have?
+- Compare the companies
+Follow-ups work too, e.g. "What about Tesla?" or "And in 2023?".
+
+You: What is Apple's total revenue?
+Bot: Apple's total revenue in FY2025 was $416.2bn, up 6.4% on the year before.
+
+You: How has net income changed over the last year?
+Bot: Apple's net income in FY2025 was $112.0bn, up 19.5% on the year before. Note: the jump is partly because 2024 included a one-off $10.2bn tax charge.
+
+You: What about Tesla?
+Bot: Tesla's net income in FY2025 was $3.8bn, down 46.5% on the year before.
+
+You: And in 2023?
+Bot: Tesla's net income in FY2023 was $15.0bn (my data has no earlier year to compare with). Note: this was boosted by a one-off $5.0bn tax benefit.
+
+You: What is Microsoft's profit margin?
+Bot: Microsoft's profit margin in FY2025 was 36.1%, so it kept about $36 of profit from every $100 of sales.
+
+You: How much debt does Apple have?
+Bot: Apple's debt ratio in FY2025 was 79.5%: for every $100 of assets it owes about $79. That's high. For Apple this mainly comes from large share buybacks, not money trouble.
+
+You: Compare the companies
+Bot: FY2025 comparison, ranked by revenue growth:
+- Microsoft: revenue growth 14.9%, profit margin 36.1%
+- Apple: revenue growth 6.4%, profit margin 26.9%
+- Tesla: revenue growth -2.9%, profit margin 4.0%
+
+You: Which company has the best profit margin?
+Bot: FY2025 comparison, ranked by profit margin:
+- Microsoft: revenue growth 14.9%, profit margin 36.1%
+- Apple: revenue growth 6.4%, profit margin 26.9%
+- Tesla: revenue growth -2.9%, profit margin 4.0%
+
+You: What's the weather like?
+Bot: Sorry, I didn't understand that. I can answer about revenue, net income, profit margin, debt, or compare the companies. Type 'help' for examples.
+
